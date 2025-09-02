@@ -1,0 +1,105 @@
+body {
+    background-color: #315515;
+}
+
+#profileContainer {
+    background-color: #9B9999;
+    border-color: #201F1F;
+    border-style: groove;
+    width: 250px;
+    height: 250px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+#profilePic {
+    width:150px;
+    height:150px;
+    margin:auto;
+    padding-top: 25px;
+    padding-left: 50px;
+}
+
+#username {
+    color: white;
+    text-align: center;
+}
+
+#closeProfile {
+    position: relative;
+    width: 100px;
+    margin: auto;
+    padding: 10px;
+}
+
+#stats {
+    position: relative;
+    background-color: #9B9999;
+    border-color: #201F1F;
+    border-style: groove;
+    width: 750px;
+    height: 200px;
+    margin: 25px auto;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+#statsTitle {
+    text-align: center;
+}
+
+#wins {
+    margin-left: 25px;
+}
+
+#losses {
+    margin-left: 25px;
+}
+
+#leaderPos {
+    margin-left: 25px;
+}
+
+#closeProfileBtn {
+    background-color: #201F1F;
+    color: white;
+    border: none;
+    padding: 10px 32px;
+    border-radius: 50px;
+    font-size: 1.1rem;
+    cursor: pointer;
+}
+
+#changeProfileFields {
+    background-color: #9B9999;
+    border-color: #201F1F;
+    border-style: groove;
+    width: 175px;
+    height: 300px;
+    margin: auto;
+    padding: 35px;
+    border-radius: 10px;
+}
+
+#cancelBtn {
+    background-color: #4a4a4a;
+    color: white;
+    border: none;
+    padding: 10px;
+    margin: 10px 50px;
+    border-radius: 50px;
+    font-size: 1.1rem;
+    cursor: pointer;
+}
+
+#submitProfileChanges {
+    background-color: #201F1F;
+    color: white;
+    border: none;
+    padding: 10px;
+    margin: 0 50px;
+    border-radius: 50px;
+    font-size: 1.1rem;
+    cursor: pointer;
+}

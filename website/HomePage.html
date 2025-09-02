@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BlackJackers</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href='https://fonts.googleapis.com/css?family=Inria Serif' rel='stylesheet'>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="logo.png" alt="BlackJackers Logo">
+            <span>BlackJackers</span>
+        </div>
+        <a href="leaderboard.html" id="leaderboard-btn">LeaderBoard</a>
+        <div class="header-buttons">
+            <div class="header-icons">
+                <div class="dropdown">
+                    <button onclick="myFunction()" class="dropbtn">
+                        <img src="calendar-icon.png" alt="Calendar" style="width: 30px; height: 30px;">
+                    </button>
+                    <div id="myDropdown" class="dropdown-content">
+                        <p class="bonus-text" style="color: black; margin-bottom: 5px;">Daily Bonus!</p>
+                      <img src="gift-icon.png" alt="Gift" style="width: 50px; height: 50px; display: block; margin: 0 auto;">
+                      <button class="claim-btn" id="claimBtn" onclick="claimReward()">Claim</button>
+                    </div>
+                  </div>
+                <a href="Profile.html">
+                    <img src="profile-icon.png" alt="Profile">
+                </a>
+                <div class="settings">
+                    <img src="settings-icon.png" alt="settings icon" class="settings-icon" onclick="toggleDropdown()">
+                    <div id="settingDDmenu" class="settingsdropdown-content">
+                        <a href="Login.html">
+                            <button class="logout-button">LogOut</button>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main>
+        <div class="game-area">
+            <h1>BLACKJACK</h1>
+            <p>Place your bets</p>
+            <div class="cards">
+                <img src="AceQueenIcons.png" alt="twoCards">
+            </div>
+    
+            <!-- Betting Area -->
+            <div class="betting-area">
+                <p>Place Your Bet</p>
+                <div class="bet-control">
+                    <button id="decrease-bet">-</button>
+                    <span id="bet-amount">0</span> Ducats
+                    <button id="increase-bet">+</button>
+                </div>
+            </div>
+            <button id="play-btn">Play</button> 
+        </div>
+    </main>
+    
+    <script src="submitting_bet_amount.js"></script>
+    <script src="scripts.js"></script>
+    <script src="DLB.js"></script>
+</body>
+</html>

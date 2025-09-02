@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BlackJackers</title>
+    <link href="https://fonts.googleapis.com/css?family=Inria Serif" rel="stylesheet">
+
+    <style>
+        body, button {
+            margin: 0;
+            font-family: 'Inria Serif';
+            color: white;
+        }
+
+        body {
+            background-color: #201F1F;
+            text-align: center;
+        }
+
+        .navbar {
+            background-color: #9B9999;
+            padding: 5px;
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+        }
+
+        .navbar img {
+            height: 2vw;
+            min-height: 36px;
+        }
+
+        .navbar h1 {
+            margin-left: 10px;
+            font-size: 24px;
+            color: #201F1F;
+        }
+
+        .container {
+            background-color: #315515;
+            padding: 30px;
+            border-radius: 10px;
+            width: 80vw;
+            min-height: calc(80vh - 50px);
+            margin: 50px auto;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .hand-display {
+            font-size: 24px;
+            font-weight: bold;
+            margin: 60px 0;
+        }
+
+        .button-container {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-around;
+            height: 300px;
+            align-items: flex-start;
+            margin-left: auto;
+            text-align: left;
+        }
+        
+        button {
+            background-color: #333333;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            border: none;
+            font-size: 20px;
+            cursor: pointer;
+            width: 120px;
+            margin-right: 80px;
+        }
+
+        button:disabled {
+            background-color: #666666;
+            cursor: not-allowed;
+        }
+
+        .message {
+            font-size: 24px;
+        }
+    </style>
+</head>
+
+<body onload="initialize()">
+    <div class="navbar">
+        <img src="logo.png" alt="Logo">
+        <h1>BlackJackers</h1>
+    </div>
+
+    <div class="container">
+        <div class="hand-display" id="dealer-hand">Dealer's Hand: </div>
+
+        <div class="button-container">
+            <div class="message" id="message"></div>
+            <button id="hit" onclick="hit()">Hit</button>
+            <button id="stand" onclick="stand()">Stand</button>
+            <button id="split" onclick="split()">Split</button>
+            <button id="double-down" onclick="doubleDown()">Double Down</button>
+        </div>
+
+        <div class="hand-display" id="player-hand">Player's Hand: </div>
+    </div>
+
+    <script src="gameplay.js"></script>
+    
+</body>
+
+</html>

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BlackJackers</title>
+    <link href="https://fonts.googleapis.com/css?family=Inria Serif" rel="stylesheet">
+
+    <style>
+        body, h2, p, button, a {
+            margin: 0;
+            font-family: 'Inria Serif';
+            color: white;
+        }
+
+        body {
+            background-color: #201F1F;
+            text-align: center;
+        }
+
+        .navbar {
+            background-color: #9B9999;
+            padding: 5px;
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+        }
+
+        .navbar img {
+            height: 2vw;
+            min-height: 36px;
+        }
+
+        .navbar h1 {
+            margin-left: 10px;
+            font-size: 24px;
+            color: #201F1F
+        }
+
+        .container {
+            background-color: #315515;
+            padding: 30px;
+            border-radius: 10px;
+            width: 80vw;
+            min-height: calc(80vh - 50px);
+            margin: 50px auto;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center; 
+        }
+
+        .container h2 {
+            margin-top: 1.5vw;
+            font-size: calc(60px + 1.5vw);
+
+        }
+
+        #message1 {
+            margin-bottom: 10px;
+            font-size: 24px;
+            margin-top: 128px;
+        }
+
+        #email {
+            margin-bottom: 72px;
+            font-size: 24px;
+            margin-top: 10px;
+        }
+
+        #message2 {
+            margin-bottom: 48px;
+            font-size: 24px;
+            margin-top: 10px;
+        }
+
+        .container b {
+            font-weight: bold;
+        }
+
+        input {
+            width: 12vw;
+            min-width: 200px;
+            padding: 10px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+            border: 2px solid transparent;
+            font-size: 16px;
+            text-align: center;
+            color: #201F1F;
+        }
+
+        input.error {
+            border-color: red;
+        }
+
+        button {
+            background-color: #333333;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            border: none;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:disabled {
+            background-color: #666666;
+            cursor: not-allowed;
+        }
+
+        .resend {
+            display: inline; 
+            margin-bottom: 48px;
+            color: white;
+            cursor: pointer;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+
+<body>
+    <div class="navbar">
+        <img src="logo.png" alt="Logo">
+        <h1>BlackJackers</h1>
+    </div>
+
+    <div class="container">
+        <h2>Email Verification</h2>
+
+        <p id="message1">Almost there! We sent a 6-digit verification code to</p>
+        <p id="email"></p>
+        <p id="message2">Enter the code below to confirm your email address.</p>
+
+        <input type="text" id="verification-code" placeholder="Enter code" maxlength="6" oninput="validateCode()">
+
+        <a id="resend-link" class="resend" onclick="resendCode()"><u>Resend code</u></a>
+
+        <button id="confirm-button" disabled onclick="confirmCode()">Confirm</button>
+    </div>
+
+    <script src="email_confirmation_scripts.js"></script>
+</body>
+
+</html>

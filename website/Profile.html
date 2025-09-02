@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="Profile.css">
+    <meta charset="UTF-8">
+    <title>User's Profile Page</title>
+    <script src="Profile.js"></script>
+</head>
+
+<body  onload="getProfileInfo()" >
+
+<header>
+    <div class="logo">
+        <img src="logo.png" alt="BlackJackers Logo">
+        <span>BlackJackers</span>
+    </div>
+    <a href="leaderboard.html" id="leaderboard-btn">LeaderBoard</a>
+    <div class="header-buttons">
+        <div class="header-icons">
+            <div class="dropdown">
+                <button onclick="myFunction()" class="dropbtn">
+                    <img src="calendar-icon.png" alt="Calendar" style="width: 30px; height: 30px;">
+                </button>
+                <div id="myDropdown" class="dropdown-content">
+                    <p class="bonus-text" style="color: black; margin-bottom: 5px;">Daily Bonus!</p>
+                    <img src="gift-icon.png" alt="Gift" style="width: 50px; height: 50px; display: block; margin: 0 auto;">
+                    <button class="claim-btn" id="claimBtn" onclick="claimReward()">Claim</button>
+                </div>
+            </div>
+            <a href="Profile.html">
+                <img src="profile-icon.png" alt="Profile">
+            </a>
+            <div class="settings">
+                <img src="settings-icon.png" alt="settings icon" class="settings-icon" onclick="toggleDropdown()">
+                <div id="settingDDmenu" class="settingsdropdown-content">
+                    <a href="Login.html">
+                        <button class="logout-button">LogOut</button>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+<h1 style="text-align:center">Profile</h1>
+
+<a id="goChangeProfile" href="ChangeProfile.html">
+    <div id="profileContainer">
+        <img id="profilePic"
+             src="defaultProfile.png"
+             alt="Profile picture. Click to change.">
+        <h2 id="nameOfUser">username</h2>
+    </div>
+</a>
+
+<div id="stats">
+    <h2 id="statsTitle">Game Statistics</h2>
+    <h3 id="balance">Balance:</h3>
+    <h3 id="wins">Wins:</h3>
+    <h3 id="losses">Losses:</h3>
+    <h3 id="leaderPos">Leaderboard Position:</h3>
+</div>
+
+<div id="closeProfile">
+    <form action="HomePage.html">
+        <button id="closeProfileBtn" value="Close">Close</button>
+    </form>
+</div>
+
+</body>
+</html>

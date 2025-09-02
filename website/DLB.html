@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Login Bonus</title>
+    <style>
+        body {
+            background-color: #315515;
+            color: white;
+            font-family: Arial, sans-serif;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .container {
+            text-align: center;
+            background-color: #2a472e;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.3);
+        }
+        input[type="text"] {
+            padding: 8px;
+            font-size: 16px;
+            width: 80%;
+            margin-bottom: 15px;
+            border: none;
+            border-radius: 4px;
+            outline: none;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            border: none;
+            border-radius: 4px;
+            background-color: #4CAF50;
+            color: white;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+    </style>
+    <script src="DLB.js"></script> <!-- Now linking to external JavaScript file -->
+</head>
+<body>
+    <div class="container">
+        <h2>Claim Your Daily Bonus</h2>
+        <p>Enter your username to claim your daily bonus of 250 ducats.</p>
+        <input type="text" id="username" placeholder="Enter Username" required>
+        <br>
+        <button onclick="claimDailyBonus()">Claim Bonus</button>
+    </div>
+</body>
+</html>

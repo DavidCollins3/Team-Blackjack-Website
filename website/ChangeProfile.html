@@ -1,0 +1,70 @@
+<?php
+session_start();
+?>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="Profile.css">
+    <meta charset="UTF-8">
+    <title>Change Profile Page</title>
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <img src="logo.png" alt="BlackJackers Logo">
+        <span>BlackJackers</span>
+    </div>
+    <a href="leaderboard.html" id="leaderboard-btn">LeaderBoard</a>
+    <div class="header-buttons">
+        <div class="header-icons">
+            <div class="dropdown">
+                <button onclick="myFunction()" class="dropbtn">
+                    <img src="calendar-icon.png" alt="Calendar" style="width: 30px; height: 30px;">
+                </button>
+                <div id="myDropdown" class="dropdown-content">
+                    <p class="bonus-text" style="color: black; margin-bottom: 5px;">Daily Bonus!</p>
+                    <img src="gift-icon.png" alt="Gift" style="width: 50px; height: 50px; display: block; margin: 0 auto;">
+                    <button class="claim-btn" id="claimBtn" onclick="claimReward()">Claim</button>
+                </div>
+            </div>
+            <a href="Profile.html">
+                <img src="profile-icon.png" alt="Profile">
+            </a>
+            <div class="settings">
+                <img src="settings-icon.png" alt="settings icon" class="settings-icon" onclick="toggleDropdown()">
+                <div id="settingDDmenu" class="settingsdropdown-content">
+                    <a href="Login.html">
+                        <button class="logout-button">LogOut</button>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+
+<h2 style="text-align: center">Change Profile</h2>
+<div id="changeProfileFields">
+    <form id="changeProfileForm" method='post' action="ChangeProfile.php">
+        <label for="changeUsername">Change username</label><br>
+        <input type="text" id="changeUsername" name="username" value=""><br><br>
+
+        <label for="changeProfilePic">New picture URL</label><br>
+        <input type="text" id="changeProfilePic" name="profilePic" value=""><br><br>
+
+        <label for="changePass">Change password</label><br>
+        <input type="password" id="changePass" name="changePass" value=""><br><br>
+
+        <label for="confirmPass">Confirm new password</label><br>
+        <input type="password" id="confirmPass" name="confirmPass" value=""><br><br>
+
+        <input type="submit" id="submitProfileChanges" value="Submit">
+    </form>
+    <button onclick="window.location.href='Profile.html'" value="Close" id="cancelBtn">Cancel</button>
+</div>
+
+<script src="ChangeProfile.js"></script>
+</body>
+</html>
